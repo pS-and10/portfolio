@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu | Web Developer</title>
+
+    <meta name="description" content="Priyanshu - Web Developer Portfolio" />
+    <meta name="author" content="Priyanshu" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: "#4f46e5",   
+        accent: "#06b6d4",    
+        darkbg: "#0f172a"      
+      }
+    }
+  }
+}
+</script>
+
+  </head>
+
+  <body
+    class="bg-gradient-to-r from-purple-900 via-indigo-900 to-slate-950 text-white"
+  >
+    <header class="fixed w-full bg-black/30 backdrop-blur-lg z-50">
+      <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold">Priyanshu</h1>
+
+        <ul class="hidden md:flex gap-6">
+          <li><a href="#about" class="hover:text-accent">About</a></li>
+          <li><a href="#skills" class="hover:text-accent">Skills</a></li>
+          <li><a href="#projects" class="hover:text-accent">Projects</a></li>
+          <li><a href="#contact" class="hover:text-accent">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section
+      class="min-h-screen flex flex-col justify-center items-center text-center px-6"
+    >
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        Hi, I'm <span class="text-accent">Priyanshu</span>
+      </h2>
+      <p class="text-lg md:text-2xl mb-6 max-w-2xl">
+        Aspiring Full Stack Developer | Building Modern Web Experiences
+      </p>
+      <div class="flex gap-4">
+        <a
+          href="#projects"
+          class="px-6 py-3 bg-accent rounded-full hover:scale-110 transition duration-300"
+        >
+          View Projects
+        </a>
+        <a
+          href="resume.pdf"
+          download
+          class="px-6 py-3 border border-white rounded-full hover:bg-white hover:text-black transition duration-300"
+        >
+          Download Resume
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="py-20 bg-black/20 backdrop-blur-lg">
+      <div class="max-w-5xl mx-auto text-center px-6">
+        <h2 class="text-3xl font-bold mb-6">About Me</h2>
+        <p class="text-lg leading-relaxed">
+          I am a passionate web developer currently exploring Full Stack
+          Development, Data Structures, and Modern UI Design. I enjoy solving
+          real-world problems and building responsive, scalable applications.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-10">Skills</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div class="bg-white/10 p-6 rounded-xl hover:scale-105 transition">
+            HTML5
+          </div>
+          <div class="bg-white/10 p-6 rounded-xl hover:scale-105 transition">
+            Tailwind CSS
+          </div>
+          <div class="bg-white/10 p-6 rounded-xl hover:scale-105 transition">
+            JavaScript
+          </div>
+          <div class="bg-white/10 p-6 rounded-xl hover:scale-105 transition">
+            React
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-black/20 backdrop-blur-lg">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-10">Projects</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Project Card -->
+          <div
+            class="bg-white/10 p-6 rounded-2xl shadow-lg hover:scale-105 transition"
+          >
+            <h2 class="text-xl font-semibold mb-2">Book Club Website</h2>
+            <p class="mb-4">Connects readers based on genre preferences.</p>
+            <a href="#" class="text-accent">View Project →</a>
+          </div>
+
+          <div
+            class="bg-white/10 p-6 rounded-2xl shadow-lg hover:scale-105 transition"
+          >
+            <h2 class="text-xl font-semibold mb-2">
+              Mental Health Landing Page
+            </h2>
+            <p class="mb-4">
+              Modern responsive UI for mental wellness platform.
+            </p>
+            <a href="#" class="text-accent">View Project →</a>
+          </div>
+
+          <div
+            class="bg-white/10 p-6 rounded-2xl shadow-lg hover:scale-105 transition"
+          >
+            <h2 class="text-xl font-semibold mb-2">To-Do App</h2>
+            <p class="mb-4">Task management app using JavaScript.</p>
+            <a href="#" class="text-accent">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20">
+      <div class="max-w-3xl mx-auto text-center px-6">
+        <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+
+        <form class="space-y-4">
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="w-full p-3 rounded bg-white/10 border border-white focus:outline-none"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="w-full p-3 rounded bg-white/10 border border-white focus:outline-none"
+          />
+          <textarea
+            placeholder="Your Message"
+            class="w-full p-3 rounded bg-white/10 border border-white focus:outline-none"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="px-6 py-3 border border-white rounded-full hover:bg-white hover:text-black transition duration-300"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-black/40 py-6 text-center">
+      <p>Made with <span class="text-read">&hearts;</span> by pS</p>
+      <p>© 2026. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
